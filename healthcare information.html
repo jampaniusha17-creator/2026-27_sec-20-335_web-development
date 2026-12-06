@@ -1,0 +1,303 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare Information Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f9fc;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #087f8c;
+            color: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            font-size: 25px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #b9f2f0;
+        }
+
+        /* Home Section */
+        .home {
+            background: linear-gradient(
+                rgba(0, 80, 90, 0.65),
+                rgba(0, 80, 90, 0.65)
+            ),
+            url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 110px 20px;
+        }
+
+        .home h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: #00b4a0;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: #006d77;
+        }
+
+        /* Common Section */
+        section {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #087f8c;
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        /* Services */
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            width: 280px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #087f8c;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #555;
+        }
+
+        /* Health Tips */
+        .tips {
+            background-color: #e4f6f5;
+        }
+
+        .tips ul {
+            display: inline-block;
+            text-align: left;
+            font-size: 17px;
+        }
+
+        .tips li {
+            margin: 12px;
+        }
+
+        /* Doctors */
+        .doctor {
+            border-top: 4px solid #00b4a0;
+        }
+
+        /* Contact */
+        .contact {
+            background-color: #e4f6f5;
+        }
+
+        .contact p {
+            margin: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #075b64;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .home h1 {
+                font-size: 30px;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>HealthCare+</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#tips">Health Tips</a></li>
+            <li><a href="#doctors">Doctors</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <div class="home" id="home">
+        <h1>Your Health, Our Priority</h1>
+        <p>Get useful healthcare information and learn how to live a healthy life.</p>
+        <a href="#services" class="btn">Explore Services</a>
+    </div>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Healthcare</h2>
+        <p>
+            Healthcare is important for maintaining a healthy lifestyle.
+            Our website provides basic health information, wellness tips,
+            and information about medical services.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>Our Healthcare Services</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <h3>General Checkup</h3>
+                <p>Regular health checkups help identify health problems early.</p>
+            </div>
+
+            <div class="card">
+                <h3>Emergency Care</h3>
+                <p>Learn about emergency medical care and when to seek immediate help.</p>
+            </div>
+
+            <div class="card">
+                <h3>Nutrition Advice</h3>
+                <p>Understand healthy eating habits and balanced nutrition.</p>
+            </div>
+
+            <div class="card">
+                <h3>Mental Health</h3>
+                <p>Learn about stress management, emotional well-being and self-care.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Health Tips -->
+    <section class="tips" id="tips">
+        <h2>Healthy Lifestyle Tips</h2>
+
+        <ul>
+            <li>Drink enough water every day.</li>
+            <li>Eat fresh fruits and vegetables.</li>
+            <li>Exercise regularly.</li>
+            <li>Get sufficient sleep.</li>
+            <li>Maintain personal hygiene.</li>
+            <li>Visit a healthcare professional for regular checkups.</li>
+        </ul>
+    </section>
+
+    <!-- Doctors -->
+    <section id="doctors">
+        <h2>Healthcare Professionals</h2>
+
+        <div class="container">
+
+            <div class="card doctor">
+                <h3>General Physician</h3>
+                <p>Provides general medical consultation and health checkups.</p>
+            </div>
+
+            <div class="card doctor">
+                <h3>Cardiologist</h3>
+                <p>Specializes in heart-related diseases and conditions.</p>
+            </div>
+
+            <div class="card doctor">
+                <h3>Nutritionist</h3>
+                <p>Provides guidance about healthy food and balanced diets.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Email: healthcare@example.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Address: Vijayawada, Andhra Pradesh</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 HealthCare+ | All Rights Reserved</p>
+        <p>For educational and general health information only.</p>
+    </footer>
+
+</body>
+</html>
+```
